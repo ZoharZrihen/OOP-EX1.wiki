@@ -19,3 +19,11 @@ This class implements basic mathematical functions such as: multiply, add, deriv
 '''function copy()''' - copies this monom's coefficient and power to a new function.
 
 '''boolean equals(Object obj)''' - returns true if equal to other function
+
+== Constructors ==
+
+''' Monom(double a, int b)''' - initialize a monom with real coefficient and non-negative integer power
+
+''' Monom(Monom ot)''' - copy constructor
+
+'''Monom(String s)''' - initialize a monom from a string of "ax^b"
