@@ -1,0 +1,5 @@
+= Class Polynom =
+This class represents a Polynom object, in the form of "a1x^b1+...+anx^bn". The polynom contains an array list of [[Monom]]'s, and it stores them as the highest power monom is the first object.
+
+This class implements basic mathematical opeartions on [[Monom]] and Polynom.
+
