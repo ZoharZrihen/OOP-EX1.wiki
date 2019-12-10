@@ -18,6 +18,8 @@ This class implements basic mathematical functions such as: multiply, add, deriv
 
 '''function copy()''' - copies this monom's coefficient and power to a new function.
 
+'''public String toString()''' - prints the monom to a string, in the form of "ax^b"
+
 '''boolean equals(Object obj)''' - returns true if equal to other function
 
 == Constructors ==
