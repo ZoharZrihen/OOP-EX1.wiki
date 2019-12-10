@@ -1,0 +1,21 @@
+= Class Monom =
+This class represents a simple monom in the form of "ax^b" as a is real, and b is a non-negative integer.
+
+This class implements basic mathematical functions such as: multiply, add, derivative...
+
+== Public methods ==
+'''Monom derivative()''' - returns a monom with the derivative of this monom.
+
+'''double f(double x)''' - returns the value of the monom at x.
+
+'''boolean isZero()''' - returns true if the monom is 0.
+
+'''void add(Monom)''' - add a monom to this monom if they are of same power.
+
+'''public void multiply(Monom d)''' - multiply this monom with another monom.
+
+'''function initFromString(String s)''' - return a new monom function from string s, if in correct format.
+
+'''function copy()''' - copies this monom's coefficient and power to a new function.
+
+'''boolean equals(Object obj)''' - returns true if equal to other function
