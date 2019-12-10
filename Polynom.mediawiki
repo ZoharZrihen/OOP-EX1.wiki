@@ -3,3 +3,6 @@ This class represents a Polynom object, in the form of "a1x^b1+...+anx^bn". The 
 
 This class implements basic mathematical opeartions on [[Monom]] and Polynom.
 
+== Public Methods ==
+'''double f(double x)''' - returns the value of the polynom at x.
+
