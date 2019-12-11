@@ -2,6 +2,8 @@
 This class represents a Polynom object, in the form of "a1x^b1+...+anx^bn". The polynom contains an array list of [[Monom]]'s, and it stores them as the highest power monom is the first object.
 
 This class implements basic mathematical opeartions on [[Monom]] and Polynom.
+----
+Examples: "5x^7+13.24x^5-9x+3", "-x", "1", "0.5x^7-9"
 
 == Public Methods ==
 '''double f(double x)''' - returns the value of the polynom at x.
@@ -16,7 +18,7 @@ This class implements basic mathematical opeartions on [[Monom]] and Polynom.
 
 '''void multiply(Polynom_able p1)''' - multiply a polynom with this polynom.
 
-'''public boolean equals(Object obj)''' - returns true if equals to [[monom]], polynom or [[complex function]].
+'''boolean equals(Object obj)''' - returns true if equals to [[monom]], polynom or [[complex function]].
 
 '''boolean isZero()''' - returns true if this polynom equals zero.
 
