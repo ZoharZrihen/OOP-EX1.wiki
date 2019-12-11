@@ -22,7 +22,7 @@ Examples: "5x^7+13.24x^5-9x+3", "-x", "1", "0.5x^7-9"
 
 '''boolean isZero()''' - returns true if this polynom equals zero.
 
-'''double root(double x0, double x1, double eps)''' - Compute a value x' (x0<=x'<=x1) for with |f(x')| < eps.
+'''double root(double x0, double x1, double eps)''' - returns a value x' (x0<=x'<=x1) for with |f(x')| < eps.
 
 '''Polynom_able derivative()''' - retuns an new polynom object derivative of this polynom.
 
