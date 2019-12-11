@@ -2,6 +2,8 @@
 This class represents a simple monom in the form of "ax^b" as a is real, and b is a non-negative integer.
 
 This class implements basic mathematical functions such as: multiply, add, derivative...
+----
+Examples: "2x^5", "9x", "10"
 
 == Public methods ==
 '''Monom derivative()''' - returns a monom with the derivative of this monom.
