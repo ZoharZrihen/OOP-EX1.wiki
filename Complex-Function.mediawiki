@@ -4,3 +4,25 @@ This class represents a complex function of type y=g(f1(x), f2(x)), where both f
 Examples: 
  "plus(x^3+5,7x-1)" - [(x^3+5)+(7x-1)] 
  "div(plus(2x^2+3,+5),mul(3x^3,4))" - [(2x^2+3)+5]/[(3x^3)*4]
+== Public Methods ==
+'''void plus(function f1)''' - adds a [[monom]]/[[polynom]]/CF to this CF - setting the operation as plus, and the new function in the right side.
+
+'''void mul(function f1)''' - multiply this CF with a [[monom]]/[[polynom]]/CF
+
+'''void div(function f1)''' - divide this CF with a [[monom]]/[[polynom]]/CF
+
+'''void max(function f1)''' - compute the maximum of this CF with a [[monom]]/[[polynom]]/CF
+
+'''void min(function f1)''' - compute the minmum of this CF with a [[monom]]/[[polynom]]/CF
+
+'''void comp(function f1)''' - compute the composite of this CF with a [[monom]]/[[polynom]]/CF
+
+'''
+== Constructors ==
+'''ComplexFunction()''' - initialize a complex function with no operation, with a zero [[polynom]].
+
+'''ComplexFunction(Object o1)''' - create a CF with no operation, and set the left function as a copy of the [[monom]], [polynom] or CF
+
+'''ComplexFunction(String s)''' - create a CF from a string such as "plus(div(7x+1,5),mul(4x^5,2))" or a legal [[monom]]/[[polynom]] string.
+
+'''ComplexFunction(String s, Object o1, Object o2)''' - create a CF with a legal operation, and two [[monom]]'s,[[polynom]]'s or complex functions.
