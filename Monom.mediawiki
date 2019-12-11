@@ -22,8 +22,7 @@ Examples: "2x^5", "9x", "10"
 
 '''public String toString()''' - prints the monom to a string, in the form of "ax^b"
 
-'''boolean equals(Object obj)''' - returns true if equal to other function
-
+'''boolean equals(Object obj)''' - returns true if equal to other monom, [[polynom]] or [[complex function]].
 == Constructors ==
 
 ''' Monom(double a, int b)''' - initialize a monom with real coefficient and non-negative integer power
