@@ -14,7 +14,7 @@ This class implements basic mathematical opeartions on [[Monom]] and Polynom.
 
 '''void multiply(Polynom_able p1)''' - multiply a polynom with this polynom.
 
-'''public boolean equals(Object obj)''' - returns true if polynom is equal to this function.
+'''public boolean equals(Object obj)''' - returns true if this polynom equals [[monom]], polynom or [[complex function]].
 
 '''boolean isZero()''' - returns true if this polynom equals zero.
 
