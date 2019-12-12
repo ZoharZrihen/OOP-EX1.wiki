@@ -2,9 +2,26 @@
 This interface represents a collection of mathematical functions which can be presented on a GUI window and can be saved (and load) to file. 
 
 The collection can store a [[monom]]/[[polynom]]/[[complex function]]
-----
-Example of a collection:
- "plus(div(1.0x+1.0,mul(mul(1.0x+3.0,1.0x-2.0),1.0x-4.0)),2.0)"
- "-1.0x^4 +2.4x^2 +3.1"
+
 == Public Methods ==
- 
+'''void initFromFile(String file)''' - initialize this Function GUI from file containing string of functions.
+
+'''void saveToFile(String file)'' - save output of functions to file.
+
+'''public void drawFunctions()''' - draw functions with default parameters: (1000x600, x[-10,10],y[-5,15],resolution 200)
+
+'''drawFunctions(String json_file)''' - draw functions in the collection using parameters from JSON file.
+
+'''boolean add(function cf)''' - adds a fucntion to the collection.
+
+'''boolean remove(Object o)''' - removes a function from collection.
+
+'''String toString()''' - prints the functions in the collection.
+
+'''boolean isEmpty()''' - returns true if collection is empty
+
+'''boolean contains(Object o)''' - returns true if collection contains the object, using "equals" method of the correct object.
+
+'''int size()''' - returns the ammount of functions in the collection.
+
+
